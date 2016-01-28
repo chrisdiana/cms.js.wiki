@@ -28,7 +28,7 @@ OR
 
 ---
 
-### NGINX
+### NGINX Server
 
 Verify that your `nginx.conf` has the `autoindex on` option:
 

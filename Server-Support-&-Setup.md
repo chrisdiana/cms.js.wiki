@@ -1,10 +1,9 @@
 
-Apache, NGINX and [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) servers are supported using **Server Mode**
-
-## Enabling the directory indexing feature
-
+Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server) and [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) servers are supported using **Server Mode**
 
 ### Apache Server 
+
+Enable the directory indexing feature
 
 **Option #1:** .htaccess Enabled
 If you have .htaccess enabled, you're good to go!
@@ -45,4 +44,18 @@ server {
                 autoindex_exact_size off;
         }
 }
+```
+
+### Node HTTP-Server
+
+Install
+
+```
+$ npm install http-server -g
+```
+
+Run in the directory where CMS.js is
+
+```
+$ http-server my-cms-js-blog/
 ```

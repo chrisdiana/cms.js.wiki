@@ -1,7 +1,7 @@
 
 Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server) and [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) servers are supported using **Server Mode**
 
----
+
 
 ## Apache Server 
 
@@ -27,7 +27,7 @@ OR
 /etc/init.d/apache2 restart
 ```
 
----
+
 
 ## NGINX Server
 
@@ -48,7 +48,7 @@ server {
 }
 ```
 
----
+
 
 ## Node HTTP-Server
 

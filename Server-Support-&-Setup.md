@@ -42,6 +42,7 @@ server {
         location / {
                 try_files $uri $uri/ /index.html;
                 autoindex on;
+                autoindex_exact_size off;
         }
 }
 ```

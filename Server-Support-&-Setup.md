@@ -1,7 +1,9 @@
 
 Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server) and [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) servers are supported using **Server Mode**
 
-### Apache Server 
+---
+
+## Apache Server 
 
 Enable the directory indexing feature
 
@@ -27,7 +29,7 @@ OR
 
 ---
 
-### NGINX Server
+## NGINX Server
 
 Verify that your `nginx.conf` has the `autoindex on` option:
 
@@ -46,7 +48,9 @@ server {
 }
 ```
 
-### Node HTTP-Server
+---
+
+## Node HTTP-Server
 
 Install
 

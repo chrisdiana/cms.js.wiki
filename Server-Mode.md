@@ -1,3 +1,4 @@
+In Server mode, CMS.js takes advantage of the Server's Directory Indexing feature. By allowing indexes, CMS.js sends an AJAX call to your specified folders and looks for Markdown or HTML files. After they are found, it takes care of everything else and delivers a full website.
 
 Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server), [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) and [Python SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html) servers are supported using **Server Mode**.
 

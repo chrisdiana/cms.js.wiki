@@ -1,5 +1,5 @@
 
-Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server) and [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) servers are supported using **Server Mode**.
+Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server), [Node Ecstatic](https://github.com/jfhbrook/node-ecstatic) and [Python SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html) servers are supported using **Server Mode**.
 
 
 
@@ -8,7 +8,7 @@ Apache, NGINX, [Node HTTP-Server](https://github.com/indexzero/http-server) and 
 For CMS.js to run, make sure to enable the directory indexing feature. You can do this two ways:
 
 * **Option #1:** Enable .htaccess - If you have .htaccess enabled, you're good to go!
-* **Option # 2:** Apache config file - Add directory option to Apache configuration file `/etc/httpd/httpd.conf` or `/etc/apache2/apache2.conf` most likely:
+* **Option #2:** Apache config file - Add directory option to Apache configuration file `/etc/httpd/httpd.conf` or `/etc/apache2/apache2.conf` most likely:
 
 ```
 <Directory /var/www/mysite.com/>

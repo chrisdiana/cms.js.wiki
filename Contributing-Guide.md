@@ -1,4 +1,3 @@
-# CMS.js Contributing Guide
 Hey! We are really excited that you are interested in contributing to CMS.js. Before submitting your contribution though, please make sure to take a moment and read through the following guidelines.
 
 ## Pull Request Guidelines

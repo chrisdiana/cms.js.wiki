@@ -2,11 +2,12 @@ Hey! We are really excited that you are interested in contributing to CMS.js. Be
 
 ## Pull Request Guidelines
 
-* The `master` branch is basically just a snapshot of the latest stable release. All development should be done in dedicated branches. Do not submit PRs against the `master` branch.
-* Checkout a topic branch from the `develop` branch, and merge back against that branch.
+* Checkout a topic branch from the `main` branch, and merge back against that branch.
 * Work in the `src` folder and DO NOT check in `dist` code in the commits.
 * It's OK to have multiple small commits as you work on the PR.
 * Before submitting a PR, please make sure you have fixed all ESLint errors.
+* If adding a new feature provide a convincing reason to add this feature. Ideally, you should open a suggestion issue first and have it approved before working on it.
+* If fixing bug add (fix #xxxx[,#xxxx]) (#xxxx is the issue id) in your PR title for a better release log, e.g. update entities encoding/decoding (fix #3899). Provide a detailed description of the bug in the PR along with the environment (OS, browser, version, etc).
 
 ## Development Setup
 
